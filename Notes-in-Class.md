@@ -5,7 +5,7 @@ IP (address)
 LAN (Local Area Network)
 DNS DOMAIN Name System (human readable name for IP)
 TCP (Transmission Control Protocol) the way to contactSending message over the system 
-- SMTP -->html 
+- SMTP -->html <head>
 - FTP
 - HTTP
 
@@ -36,6 +36,8 @@ HTML:
   <HEAD> users cannot see, title
   </HEAD>
   <BODY>
-   
+   elements 
+   attributes -->link 
+href http reference
   </BODY>
 </html> closing tag, to respond to the opening 
