@@ -1,25 +1,41 @@
+##0125
 Web !== Internet 
 
-IP
+IP (address)
 LAN (Local Area Network)
-DNS DOMAIN Name System (human readable name)
-TCP (Transmission Control Protocol)Sending message over the system 
-- SMTP
+DNS DOMAIN Name System (human readable name for IP)
+TCP (Transmission Control Protocol) the way to contactSending message over the system 
+- SMTP -->html 
 - FTP
 - HTTP
--->html
+
 Important to test browser --> the way people gonna use for 
 
 language of Web
-- HTML (what is on the page, where, how large, color)
-- CSS (describe the page )
+- HTML (what is on the page, where, how large, color, structure)
+- CSS (describe the page, style the page )
 - Java
 
 Web Standards Committee (framework)
 
-UX
-- IA(Information Architect) most needed info
+UX (User Experience)
+- Responsive 
+- UI (User Interface)
+- IA(Information Architecture) most needed info, organize the info
 - Visual Design 
 
 Web  Display 
 - Etsy handmade
+
+##0127
+
+Server(Back-end) VS Client (Front-end/HTML/CSS)
+both have IP, and Client request info from Server, Server can have database to update 
+HTML: 
+<html> opening tag
+  <HEAD> users cannot see, title
+  </HEAD>
+  <BODY>
+   
+  </BODY>
+</html> closing tag, to respond to the opening 
