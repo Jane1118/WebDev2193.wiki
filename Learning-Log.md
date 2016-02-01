@@ -17,24 +17,24 @@ Body: something shows on the web
 4.'<ul style="list-style-type:none">' no order, without any square or point. Default：point
    '<or>' order, with number
 
-*Structure: '<header>, <nav>, <article>, <section>, <aside>, and <footer> elements.'
+*Structure: (<header>, <nav>, <article>, <section>, <aside>, and <footer> elements.)
 ![](http://learn.shayhowe.com/assets/images/courses/html-css/getting-to-know-html/building-structure.png)
 *'<div>' function and the meaning of padding, margin and border.
 http://learn.shayhowe.com/assets/images/courses/html-css/opening-the-box-model/box-model.png
 *Table -- a good way to organize the layout
 
-Tables are defined with the '<table>' tag.
-Tables are divided into table rows with the '<tr>' tag.
-Table rows are divided into table data with the '<td>' tag.
-A table row can also be divided into table headings with the '<th>' tag.
+Tables are defined with the (table) tag.
+Tables are divided into table rows with the (tr) tag.
+Table rows are divided into table data with the (td) tag.
+A table row can also be divided into table headings with the (th) tag.
 
 ##3.Style 
  I can use style function to define the position, color, size, font,etc of the text and image. 
 What I used in my HW
 
- h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"
+ (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"
 		
-    /h1
+    /h1)
 Besides using the color names, RGB color values can be specified using this formula: rgb(red, green, blue), and hexadecimal color values in the form: #RRGGBB, where RR (red), GG (green) and BB (blue) are hexadecimal values between 00 and FF (same as decimal 0-255).
 
 ##4.video
