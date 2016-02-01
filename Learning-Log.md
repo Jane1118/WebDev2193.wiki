@@ -23,10 +23,10 @@ Body: something shows on the web
 http://learn.shayhowe.com/assets/images/courses/html-css/opening-the-box-model/box-model.png
 *Table -- a good way to organize the layout
 
-Tables are defined with the <table> tag.
-Tables are divided into table rows with the <tr> tag.
-Table rows are divided into table data with the <td> tag.
-A table row can also be divided into table headings with the <th> tag.
+Tables are defined with the '<table>' tag.
+Tables are divided into table rows with the '<tr>' tag.
+Table rows are divided into table data with the '<td>' tag.
+A table row can also be divided into table headings with the '<th>' tag.
 
 ##3.Style 
  I can use style function to define the position, color, size, font,etc of the text and image. 
