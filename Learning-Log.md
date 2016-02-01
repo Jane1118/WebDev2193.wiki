@@ -7,18 +7,25 @@ The <meta> tag provides metadata about the HTML document. Metadata will not be d
 Body: something shows on the web 
 ##2.Layout 
 *Useful codes
+
 1.pre defines preformatted text.
+
 2.hr  a thematic break, good way to separate context
+
 3.br change a line
+
 4.'<ul style="list-style-type:none">' no order, without any square or point. Default：point
    '<or>' order, with number
+
 *Structure: <header>, <nav>, <article>, <section>, <aside>, and <footer> elements.
 ![](http://learn.shayhowe.com/assets/images/courses/html-css/getting-to-know-html/building-structure.png)
-*<div> function and the meaning of padding, margin and border.
+*'<div>' function and the meaning of padding, margin and border.
 http://learn.shayhowe.com/assets/images/courses/html-css/opening-the-box-model/box-model.png
 
 ##3.Style 
  I can use style function to define the position, color, size, font,etc of the text and image. 
 What I used in my HW
-'<h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;">		
-    </h1>'
+
+ h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"
+		
+    /h1
