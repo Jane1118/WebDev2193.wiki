@@ -51,8 +51,8 @@ So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weig
 html: div class="A"/ p class ="b"    css:.A p{}/.A P.b{}
 
 **character**
--animation: name(keyframe name) duration(in seoncds) timing-function(velocity) delay iteration-count direction(reverse or return);
--background:
+* animation: name(keyframe name) duration(in seoncds) timing-function(velocity) delay iteration-count direction(reverse or return);
+* background:
 background-color
 background-position
 background-size
