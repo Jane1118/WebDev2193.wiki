@@ -50,7 +50,7 @@ So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weig
 **Combining:** all elements in A except for one element called b
 html: div class="A"/ p class ="b"    css:.A p{}/.A P.b{}
 
-**character**
+**Character**
 * animation: name(keyframe name) duration(in seoncds) timing-function(velocity) delay iteration-count direction(reverse or return);
 * background:
 background-color
@@ -61,5 +61,7 @@ background-origin
 background-clip(the area where the picture draws up)
 background-attachment (fixed to floating)
 background-image
-
-
+*broder:
+border-width
+border-style
+border-color
