@@ -65,3 +65,5 @@ background-image
 border-width
 border-style
 border-color
+border-bottom/left/right/top
+border-image
