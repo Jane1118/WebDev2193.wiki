@@ -48,4 +48,5 @@ PNG:A= alpha channel -->Best for icons, logos, or when you need to use transpare
 GIF: not too many colors, animation small size, video formats (MPEG / WEBM) have better compression.  
 SVG:Vector-->animation(path)   
 **Everything** is copyrighted.  
-Sources:Flickr advanced search  /  freevectorfinder.com / iconfinder.com  /  thenounproject.com
+Sources:Flickr advanced search  /  freevectorfinder.com / iconfinder.com  /  thenounproject.com  
+picture tag:Container for Responsive Images andBrowser loads the image that best fits the screen size. Using many sources to fit in the different sizes.
