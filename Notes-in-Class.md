@@ -41,3 +41,11 @@ HTML:
 href http reference
   </BODY>
 </html> closing tag, to respond to the opening 
+
+##0208
+JEPG:fit for many colors  
+PNG:A= alpha channel -->Best for icons, logos, or when you need to use transparency.  
+GIF: not too many colors, animation small size, video formats (MPEG / WEBM) have better compression.  
+SVG:Vector-->animation(path)
+**Everything** is copyrighted.  
+Sources:Flickr advanced search  freevectorfinder.com  iconfinder.com  thenounproject.com
