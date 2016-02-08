@@ -29,7 +29,8 @@ Table rows are divided into table data with the (td) tag.
 A table row can also be divided into table headings with the (th) tag.
 
 ##3.Style 
- I can use style function to define the position, color, size, font,etc of the text and image. 
+ I c
+an use style function to define the position, color, size, font,etc of the text and image. 
 What I used in my HW
 
  (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"
@@ -39,3 +40,6 @@ Besides using the color names, RGB color values can be specified using this form
 
 ##4.video
  use the (video) element, src:source from, type
+
+
+#homework2
