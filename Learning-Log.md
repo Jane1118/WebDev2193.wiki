@@ -61,7 +61,7 @@ background-origin
 background-clip(the area where the picture draws up)
 background-attachment (fixed to floating)
 background-image
-*broder:
+* broder:
 border-width
 border-style
 border-color
