@@ -1,4 +1,4 @@
-#homework1
+#homework1 html5
 By reading the given source, I learned many concepts and useful codes and applied to my homework. 
 ##1. The difference between the content in head and in body
 Head: something shows on the tab --(meta) tag
@@ -42,4 +42,24 @@ Besides using the color names, RGB color values can be specified using this form
  use the (video) element, src:source from, type
 
 
-#homework2
+#homework2 CSS
+**Specify:**
+When the code declares after another, the later one will overrule the former.
+So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weight of a selector, the more superiority the selector is given when a styling conflict occurs.
+
+**Combining:** all elements in A except for one element called b
+html: div class="A"/ p class ="b"    css:.A p{}/.A P.b{}
+
+**character**
+-animation: name(keyframe name) duration(in seoncds) timing-function(velocity) delay iteration-count direction(reverse or return);
+-background:
+background-color
+background-position
+background-size
+background-repeat(value 3)
+background-origin
+background-clip(the area where the picture draws up)
+background-attachment (fixed to floating)
+background-image
+
+
