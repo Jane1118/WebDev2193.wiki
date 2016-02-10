@@ -60,3 +60,14 @@ Pseudo-class: .class-name:hover
 ID: #id-name 
 Child (direct descendant): li > a    
 Descendant (any child): li a
+**Grid**  
+12 columns (3/4)  
+Header - Main content/ siderbar  
+Nesting: boxes insider other boxes  
+**Css: display:** 
+block：div, h1/h6,p
+inline(内联的):span, a, img  
+Float
+Clear  
+Overflow  
+padding has the same background, but margin does not.
