@@ -50,3 +50,13 @@ SVG:Vector-->animation(path)
 **Everything** is copyrighted.  
 Sources:Flickr advanced search  /  freevectorfinder.com / iconfinder.com  /  thenounproject.com  
 picture tag:Container for Responsive Images andBrowser loads the image that best fits the screen size. Using many sources to fit in the different sizes.
+##0210
+Selector Types:
+Universal: *  
+Element / Tag Name: li  
+Class: .class-name  
+Pseuo-Element: a:hover, li:first-child, li:before  
+Pseudo-class: .class-name:hover   
+ID: #id-name 
+Child (direct descendant): li > a    
+Descendant (any child): li a
