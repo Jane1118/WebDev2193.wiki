@@ -82,3 +82,5 @@ save them: Put them in variable--> var myVar; var myVar = "hello world"; 输入m
 
 * 20.0 (floating number)/= 20
 3 Basic Data types: string (text, does not matter by using "" or '') numbers(myVar = myVar +"" --> myVar += "", ++, --) bullying(True/False)
+Elts [0] number them 
+length 有几个， [0] 0 position,第一个
