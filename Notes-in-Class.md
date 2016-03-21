@@ -71,3 +71,14 @@ Float
 Clear  
 Overflow  
 padding has the same background, but margin does not.
+
+##0321
+Document (DOM:JS-->MODEL)-->html-->HEAD & BODY-->DIV
+Document is an object in JS. 
+Eg, Jason is an object.
+*Properties* (Name: Jason, Age:30) *Methods*: getOlder() age=age+1  *Events(driven, trigger methods)*: wake up 
+getElementById: search the element by ID
+save them: Put them in variable--> var myVar; var myVar = "hello world"; 输入myVar， 出现"hello world"
+
+* 20.0 (floating number)/= 20
+3 Basic Data types: string (text, does not matter by using "" or '') numbers(myVar = myVar +"" --> myVar += "", ++, --) bullying(True/False)
