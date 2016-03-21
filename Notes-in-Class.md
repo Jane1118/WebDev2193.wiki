@@ -81,6 +81,8 @@ getElementById: search the element by ID
 save them: Put them in variable--> var myVar; var myVar = "hello world"; 输入myVar， 出现"hello world"
 
 * 20.0 (floating number)/= 20
-3 Basic Data types: string (text, does not matter by using "" or '') numbers(myVar = myVar +"" --> myVar += "", ++, --) bullying(True/False)
+3 Basic Data types: string (text, does not matter by using "" or '') numbers(myVar = myVar +"" --> myVar += "", ++, --) Booleans(True/False)
 Elts [0] number them 
 length 有几个， [0] 0 position,第一个
+arr.push("X") 加上X
+arr.pop()清除？
