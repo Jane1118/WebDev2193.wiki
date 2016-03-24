@@ -86,3 +86,10 @@ Elts [0] number them
 length 有几个， [0] 0 position,第一个
 arr.push("X") 加上X
 arr.pop()清除？
+
+##0323
+&&, !, ||=or    
+*Event*
+function myFunc(){
+alert("")-->means the other function 
+} 
