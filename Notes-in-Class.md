@@ -107,5 +107,5 @@ outside the function(), global variable,  global var default
 .join(', ')表示连个用， 连接
 
 flavors.Container.appendChild(i) or document.body.appendChild(li);把这个element添加到body去
-5、search <input >
+5、search <input type="" >
 
