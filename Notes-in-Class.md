@@ -95,5 +95,17 @@ alert("")-->means the other function
 } 
 
 ##0328
-the scope of variable, only can access under the function (), local variable, 
-outside the function(), global variable, but "i" global var default 
+1、 the scope of variable, only can access under the function (), local variabl, ue, 
+outside the function(), global variable,  global var default 
+2、e.stopPropagation; stop things. 
+3、Var obj = {“name”: "JJ", "age":"30", "getOlder": function(){this.age++;}}
+这里变量就是 obj.name. obj.age， function是 obj.getOlder
+在{}里用 ;-->Syntaxerror!!!using comma, last one, no comma. this 这里就是obj. = obj.age++
+4、var flavor = [{}{}{}] array about objects, can do the *for loop* 
+{"name":"A","allergies":["dairy", "nuts"]}，{},{}
+建一个 var flavorContainer = document.getElementById('flavors');(html 中建一个main id="flavors")就不用everytime for loop
+.join(', ')表示连个用， 连接
+
+flavors.Container.appendChild(i) or document.body.appendChild(li);把这个element添加到body去
+5、search <input >
+
