@@ -93,3 +93,7 @@ arr.pop()清除？
 function myFunc(){
 alert("")-->means the other function 
 } 
+
+##0328
+the scope of variable, only can access under the function (), local variable, 
+outside the function(), global variable, but "i" global var default 
