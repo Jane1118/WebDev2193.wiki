@@ -109,4 +109,5 @@ outside the function(), global variable,  global var default
 flavors.Container.appendChild(i) or document.body.appendChild(li);把这个element添加到body去
 5、search <input type="" >
 6. JQuery, using $('#flavors') to replace the getElementById('flavors'), using append instead of appendChild 
-
+  search: "keyup"
+ $('#search').on（{'keyup'}, blur function）
