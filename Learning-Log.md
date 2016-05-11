@@ -68,8 +68,49 @@ border-bottom/left/right/top
 border-image
 
 ##LL5
+Using @media to define different style rules for different media types/devices, which can help to solve the problems occured due to the change of view port. It can be used to check many things, such as: width and height of the viewport or width and height of the device. It is good for containe  to limit the mix weight or height to avoid the change in position of sections.
+I used the nth-child(n)  to try to select more than one parts which have something in common to define the same charater to them only using one function. The :nth-child(n) selector matches every element that is the nth child, regardless of type, of its parent. n can be a number, a keyword, or a formula. I use n=2 to make the every second picture to float right to make two columns. But I met some problems. When I zoom in or out the web in a brower, it will misaliagn. I tried to use @media to solve it, but it didn't work. So it mignt not due to this? Also, you can use, nth-child (odd)/nth-child(even). Or using a formula (an + b), and  a represents a cycle size, n is a counter (starts at 0), and b is an offset value, just Arithmetic progression！  It is  much more conveninet to use when seperating different orders, like 3th, 8th, 13th, 18th, not only odd and even.
+Using transition funtion to realize animation! It was super cool!! Transitions allows you to change property values smoothly (from one value to another), over a given duration. To create a transition effect, you must specify two things: the property you want to add an effect to and the duration of the effect. If the duration part is not specified, the transition will have no effect, a sudden change, because the default value is 0. 
+
+##LL6
 http://css3.bradshawenterprises.com/cfimg/
 
 Instead of Javascript to toggel class with a delay, I realized the effect of cross fading multiple images in my home page by easy CSS @keyframes Rule.  First, insert images abosolutely positioned on top of each other and define them by id. Secondly, use CSS keyframes to define them with different states, one with top image transparent, one with bottom imageopaque.The @keyframes Rule specifies the animation that  is created by gradually changing from one set of CSS styles to another. When the style change will happen can be specified  in percent, or with the keywords "from" and "to", which is the same as 0% (from, start) and 100% (to, end).  
 So, based on the number of images, the presenationa time and the duration for cross fading, I calculated the keyframes betweem 0% and 100%. The opacity for 0%, 100% and the first keyframe after 0 should be 1, which accounts for the transition time. And the opacity for the rest keyframes should be 0, which  accounts for the persentation time.  Due to many images locates in the same positon and uses the same rule, setting different time for delay can realize the effect by using animation-delay. And for many images, using nth-of-type (n) to define them is much easier than naming them with different classes.  But, there exits a problem that will not occur by using Javascript: it is not seamless. Due to there is no image after the last one, the next round will transform from blank (opacity:1) to the image. @-webkit-keyframes is used for Chrome, Safari, Opera and @keyframes is for  Standard syntax.
   In addition, @keyframes Rule can realize the movement or other charater changing, such as color changing  of objects.
+http://www.w3schools.com/js/js_intro.asp
+http://www.w3schools.com/js/js_intro.asp
+To change the content by using easy JavaScript with click
+In CSS, we can realize the change of the content with display none or not, or keyframe to define its different status in different time point. However with JavaScript, it will be easier to do that, particularly, on many parts of content in html. 
+For instance, the most useful  getElement ById & innerHTML
+<body>
+<h1>Click button to get the answer</h1>
+<p id="question">Are Jane a genius?</p>
+<button type="button"
+onclick="document.getElementById('question').innerHTML = ''Of course!!">
+Click Me!</button>
+</body>
+Also, it can be applied to the change of font or style instead of CSS hover, active, because JavaScript functions as changing CSS, the html style. For instance, 
+<body>
+<h1>Are Jane a genius?</h1>
+<p id="strong">Of course!!</p>
+<button type="button" onclick="myFunction()">Click Me!</button>
+<script>
+function myFunction() {
+var x = document.getElementById("strong");
+x.style.fontSize = "30px";
+x.style.fontFamily = "Herculanum"
+x.style.color = "#f2a4a";
+}
+</script>
+</body>
+Notice, you need to assign a variable x to put instructions on it.  And differing from CSS coding by font-family, we use fontFamily, capitalise the first letter of the second word instead of using dash.
+
+Another interesting but easy thing to do with JavaScript is to use a box window to display something. For instance, 
+<body>
+<h1>My Web</h1>
+<script>
+window.alert("welcome");
+</script>
+</body>
+It was super easy to get window popup!!
