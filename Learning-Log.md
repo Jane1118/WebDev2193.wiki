@@ -4,8 +4,9 @@ Head: something shows on the tab --(meta) tag
 Metadata is data (information) about data.
 The <meta> tag provides metadata about the HTML document. Metadata will not be displayed on the page, but will be machine passable. Meta elements are typically used to specify page description, keywords, author of the document, last modified, and other metadata.The metadata can be used by browsers (how to display content or reload page), search engines (keywords), or other web services.
 Body: something shows on the web 
+HTML Elements: http://www.w3schools.com/html/html_elements.asp
 
-##LL2.Layout 
+##LL2.Layout
 *Useful codes
 
 1.pre defines preformatted text.
@@ -27,21 +28,24 @@ Tables are defined with the (table) tag.
 Tables are divided into table rows with the (tr) tag.
 Table rows are divided into table data with the (td) tag.
 A table row can also be divided into table headings with the (th) tag.
+Although we can achieve pretty nice layouts with HTML tables, but tables weren't really designed as a layout tool. Tables are more suited to presenting tabular data.
+So, another popular way is to use  <div> element,  a block level element used for grouping HTML elements. While the <div> tag is a block-level element, the HTML <span> element is used for grouping elements at an inline level.
+     http://www.tutorialspoint.com/html/html_layouts.htm
+
 
 ##LL3.Style 
  I can use style function to define the position, color, size, font,etc of the text and image. 
-What I used in my HW
+What I used in my HW1
 
- (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"
-		
+ (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"	
     /h1)
 Besides using the color names, RGB color values can be specified using this formula: rgb(red, green, blue), and hexadecimal color values in the form: #RRGGBB, where RR (red), GG (green) and BB (blue) are hexadecimal values between 00 and FF (same as decimal 0-255).
 
-##LL4.video
- use the (video) element, src:source from, type
 
 
-##LL5
+
+
+##LL4 connection with HTML and CSS
 **Specify:**
 When the code declares after another, the later one will overrule the former.
 So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weight of a selector, the more superiority the selector is given when a styling conflict occurs.
@@ -67,13 +71,13 @@ border-color
 border-bottom/left/right/top
 border-image
 
-##LL6 How to use @media 
+##LL5 How to use @media 
 http://www.w3schools.com/cssref/css3_pr_mediaquery.asp
 Using @media to define different style rules for different media types/devices, which can help to solve the problems occured due to the change of view port. It can be used to check many things, such as: width and height of the viewport or width and height of the device. It is good for containe  to limit the mix weight or height to avoid the change in position of sections.
 I used the nth-child(n)  to try to select more than one parts which have something in common to define the same charater to them only using one function. The :nth-child(n) selector matches every element that is the nth child, regardless of type, of its parent. n can be a number, a keyword, or a formula. I use n=2 to make the every second picture to float right to make two columns. But I met some problems. When I zoom in or out the web in a brower, it will misaliagn. I tried to use @media to solve it, but it didn't work. So it mignt not due to this? Also, you can use, nth-child (odd)/nth-child(even). Or using a formula (an + b), and  a represents a cycle size, n is a counter (starts at 0), and b is an offset value, just Arithmetic progression！  It is  much more conveninet to use when seperating different orders, like 3th, 8th, 13th, 18th, not only odd and even.
 Using transition funtion to realize animation! It was super cool!! Transitions allows you to change property values smoothly (from one value to another), over a given duration. To create a transition effect, you must specify two things: the property you want to add an effect to and the duration of the effect. If the duration part is not specified, the transition will have no effect, a sudden change, because the default value is 0. 
 
-##LL7 Cross fading multiple images 
+##LL6 Cross fading multiple images 
 http://css3.bradshawenterprises.com/cfimg/
 
 Instead of Javascript to toggel class with a delay, I realized the effect of cross fading multiple images in my home page by easy CSS @keyframes Rule.  First, insert images abosolutely positioned on top of each other and define them by id. Secondly, use CSS keyframes to define them with different states, one with top image transparent, one with bottom imageopaque.The @keyframes Rule specifies the animation that  is created by gradually changing from one set of CSS styles to another. When the style change will happen can be specified  in percent, or with the keywords "from" and "to", which is the same as 0% (from, start) and 100% (to, end).  
@@ -82,7 +86,7 @@ So, based on the number of images, the presenationa time and the duration for cr
 
 
 
-##LL8 getElementById & window
+##LL7 getElementById & window
 http://www.w3schools.com/js/js_intro.asp
 To change the content by using easy JavaScript with click
 In CSS, we can realize the change of the content with display none or not, or keyframe to define its different status in different time point. However with JavaScript, it will be easier to do that, particularly, on many parts of content in html. 
@@ -120,7 +124,7 @@ Another interesting but easy thing to do with JavaScript is to use a box window 
 It was super easy to get window popup!!
 
 
-##LL9: Document.querySelectorAll()&Document.querySelector()
+##LL8: Document.querySelectorAll()&Document.querySelector()
 
 The querySelectorAll() method returns a collection of an element's child elements that match a specified CSS selectors, and it was used in my calcualtor homework to collect all elements with a certain class and made function on them. It can used as a static NodeList object that means a collection of nodes and changes in the DOM has no effect in the collection.         These nodes can be accessed by index numbers, starting from 0.
 The querySelector() method returns the first element within the document that matches the specified group of selectors.
@@ -143,7 +147,7 @@ Document.querySelector()
 Returns the first element within the document (using depth-first pre-order traversal of the document's nodes|by first element in document markup and iterating through sequential nodes by order of amount of child nodes) that matches the specified group of selectors.
 
 
-##LL10: Install a jQuery plugin
+##LL9: Install a jQuery plugin
 http://www.tutorialspoint.com/jquery/jquery-plugins.html
 
 Using jQuery plugin is a good way of learning a magic of JavaScript for beginners and relatively easy to learn. In addition to download the plugin and understand README, the first step is to load jQuery Library with geogle server and put it in <header> as we learned in class. And then, put the download files into corresponding folders, that is, put .js to js folders and .css to CSS folders. Also, just like linking to the regular .css stylesheet or javaScript, link to these files in <header> with your own .css file first in line to override parts of the pre-set from the plugin. Next, write according HTML and js based on the jQuery plugin documentation instructions to initialize the plugin. For example, Magnific Popup, a responsive lightbox & dialog script with focus on performanc with any device. http://dimsemenov.com/plugins/magnific-popup/documentation.html
