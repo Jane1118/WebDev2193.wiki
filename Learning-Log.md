@@ -1,11 +1,10 @@
-#homework1 html5
-By reading the given source, I learned many concepts and useful codes and applied to my homework. 
-##1. The difference between the content in head and in body
+
+##LL1. The difference between the content in head and in body
 Head: something shows on the tab --(meta) tag
 Metadata is data (information) about data.
 The <meta> tag provides metadata about the HTML document. Metadata will not be displayed on the page, but will be machine passable. Meta elements are typically used to specify page description, keywords, author of the document, last modified, and other metadata.The metadata can be used by browsers (how to display content or reload page), search engines (keywords), or other web services.
 Body: something shows on the web 
-##2.Layout 
+##LL2.Layout 
 *Useful codes
 
 1.pre defines preformatted text.
@@ -28,7 +27,7 @@ Tables are divided into table rows with the (tr) tag.
 Table rows are divided into table data with the (td) tag.
 A table row can also be divided into table headings with the (th) tag.
 
-##3.Style 
+##LL3.Style 
  I c
 an use style function to define the position, color, size, font,etc of the text and image. 
 What I used in my HW
@@ -38,7 +37,7 @@ What I used in my HW
     /h1)
 Besides using the color names, RGB color values can be specified using this formula: rgb(red, green, blue), and hexadecimal color values in the form: #RRGGBB, where RR (red), GG (green) and BB (blue) are hexadecimal values between 00 and FF (same as decimal 0-255).
 
-##4.video
+##LL4.video
  use the (video) element, src:source from, type
 
 
