@@ -33,19 +33,20 @@ So, another popular way is to use  <div> element,  a block level element used fo
      http://www.tutorialspoint.com/html/html_layouts.htm
 
 
-##LL3.Style 
- I can use style function to define the position, color, size, font,etc of the text and image. 
-What I used in my HW1
 
- (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"	
-    /h1)
-Besides using the color names, RGB color values can be specified using this formula: rgb(red, green, blue), and hexadecimal color values in the form: #RRGGBB, where RR (red), GG (green) and BB (blue) are hexadecimal values between 00 and FF (same as decimal 0-255).
 
 
 
 
 
 ##LL4 connection with HTML and CSS
+ I can use style function to define the position, color, size, font,etc of the text and image. 
+What I used in my HW1
+ (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"	
+    /h1)
+Besides using the color names, RGB color values can be specified using this formula: rgb(red, green, blue), and hexadecimal color values in the form: #RRGGBB, where RR (red), GG (green) and BB (blue) are hexadecimal values between 00 and FF (same as decimal 0-255).
+But we can use css to edit all the style elements of web, and transition property is really interesting since it can show some cool animation and effects.
+http://www.w3schools.com/css/default.asp
 **Specify:**
 When the code declares after another, the later one will overrule the former.
 So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weight of a selector, the more superiority the selector is given when a styling conflict occurs.
@@ -54,7 +55,6 @@ So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weig
 html: div class="A"/ p class ="b"    css:.A p{}/.A P.b{}
 
 **Character**
-* animation: name(keyframe name) duration(in seoncds) timing-function(velocity) delay iteration-count direction(reverse or return);
 * background:
 background-color
 background-position
@@ -70,6 +70,26 @@ border-style
 border-color
 border-bottom/left/right/top
 border-image
+
+##LL4.Transition and transform by CSS
+http://www.w3schools.com/cssref/css3_pr_transform.asp
+The transform property applies a 2D or 3D transformation to an element. This property allows users to rotate, scale, move, skew, etc., elements, leading to a very interesting animation. Notice: they have different functions for different browser supports. In general, using all functions can avoid errors due to different browsers.
+      Syntax: transform: none|transform-functions|initial|inherit; 
+For instance,
+translateX(x)	Defines a translation, using only the value for the X-axis	
+translateY(y)	Defines a translation, using only the value for the Y-axis	
+translateZ(z)	Defines a 3D translation, using only the value for the Z-axis		
+rotate(angle)	Defines a 2D rotation, the angle is specified in the parameter
+rotate3d(x,y,z,angle)	Defines a 3D rotation	
+rotateX(angle)	Defines a 3D rotation along the X-axis	
+rotateY(angle)	Defines a 3D rotation along the Y-axis	
+rotateZ(angle)	Defines a 3D rotation along the Z-axis	
+The following is popular to use combined with making cool button. 
+skew(x-angle,y-angle)	Defines a 2D skew transformation along the X- and the Y-axis	
+skewX(angle)	Defines a 2D skew transformation along the X-axis	
+skewY(angle)	Defines a 2D skew transformation along the Y-axis	
+http://codepen.io/jcoulterdesign/pen/xVJWvz
+
 
 ##LL5 How to use @media 
 http://www.w3schools.com/cssref/css3_pr_mediaquery.asp
