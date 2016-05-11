@@ -107,10 +107,10 @@ Also, it can be applied to the change of font or style instead of CSS hover, act
 Notice, you need to assign a variable x to put instructions on it.  And differing from CSS coding by font-family, we use fontFamily, capitalise the first letter of the second word instead of using dash.
 
 Another interesting but easy thing to do with JavaScript is to use a box window to display something. For instance, 
-        <body>
-        <h1>My Web</h1>
-     <script>
-     window.alert("welcome");
-     </script>
-     </body>
+           <body>
+          <h1>My Web</h1>
+            <script>
+         window.alert("welcome");
+          </script>
+           </body>
 It was super easy to get window popup!!
