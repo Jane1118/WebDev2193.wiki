@@ -83,13 +83,13 @@ http://www.w3schools.com/js/js_intro.asp
 To change the content by using easy JavaScript with click
 In CSS, we can realize the change of the content with display none or not, or keyframe to define its different status in different time point. However with JavaScript, it will be easier to do that, particularly, on many parts of content in html. 
 For instance, the most useful  getElement ById & innerHTML
-    <body>
+
     <h1>Click button to get the answer</h1>
      <p id="question">Are Jane a genius?</p>
      <button type="button"
          onclick="document.getElementById('question').innerHTML = ''Of course!!">
           Click Me!</button>
-        </body>
+      
 Also, it can be applied to the change of font or style instead of CSS hover, active, because JavaScript functions as changing CSS, the html style. For instance, 
 
       <h1>Are Jane a genius?</h1>
