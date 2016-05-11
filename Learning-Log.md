@@ -196,8 +196,9 @@ return age >= 18;
 function myFunction() {
 document.getElementById("demo").innerHTML = ages.filter(checkAdult);
 }
-The result will be numbers that are larger than 18, that is, 32, 33, 40.
-We can use jQuery with filter,hidden to help us realize searching and filtering.
+The result will be numbers that are larger than 18, that is, 32, 33, 40.    
+
+We can use jQuery with filter,hidden or moveup/down to help us realize searching and filtering.
 Syntax
 $(selector).filter(criteria,function(index))
 http://api.jquery.com/filter/
