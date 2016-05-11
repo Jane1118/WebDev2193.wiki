@@ -125,12 +125,12 @@ It was super easy to get window popup!!
 The querySelectorAll() method returns a collection of an element's child elements that match a specified CSS selectors, and it was used in my calcualtor homework to collect all elements with a certain class and made function on them. It can used as a static NodeList object that means a collection of nodes and changes in the DOM has no effect in the collection. These nodes can be accessed by index numbers, starting from 0.
 The querySelector() method returns the first element within the document that matches the specified group of selectors.
 In my homework, the querySelectorAll() method was accessed with for loop
-var keys = document.querySelectorAll('#calculator span');
+       var keys = document.querySelectorAll('#calculator span');
 for(var i = 0; i < keys.length; i++) {
 keys[i].addEventListener('click', keysClicked);
 }
 And when I wanted to build the output variable that was my first div in my html, I used query.Selector()
-function keysClicked(e){
+      function keysClicked(e){
 var outputElt = document.querySelector('.output');
 ...
 }
