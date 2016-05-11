@@ -82,7 +82,7 @@ So, based on the number of images, the presenationa time and the duration for cr
 
 
 
-##LL8 Change the content by using easy JavaScript with click
+##LL8 getElementById & window
 http://www.w3schools.com/js/js_intro.asp
 To change the content by using easy JavaScript with click
 In CSS, we can realize the change of the content with display none or not, or keyframe to define its different status in different time point. However with JavaScript, it will be easier to do that, particularly, on many parts of content in html. 
