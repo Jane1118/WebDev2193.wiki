@@ -122,9 +122,9 @@ It was super easy to get window popup!!
 
 ##LL9: Document.querySelectorAll()&Document.querySelector()
 
-The querySelectorAll() method returns a collection of an element's child elements that match a specified CSS selectors, and it was used in my calcualtor homework to collect all elements with a certain class and made function on them. It can used as a static NodeList object that means a collection of nodes and changes in the DOM has no effect in the collection. These nodes can be accessed by index numbers, starting from 0.
+The querySelectorAll() method returns a collection of an element's child elements that match a specified CSS selectors, and it was used in my calcualtor homework to collect all elements with a certain class and made function on them. It can used as a static NodeList object that means a collection of nodes and changes in the DOM has no effect in the collection.         These nodes can be accessed by index numbers, starting from 0.
 The querySelector() method returns the first element within the document that matches the specified group of selectors.
-In my homework, the querySelectorAll() method was accessed with for loop
+      In my homework, the querySelectorAll() method was accessed with for loop
        var keys = document.querySelectorAll('#calculator span');
 for(var i = 0; i < keys.length; i++) {
 keys[i].addEventListener('click', keysClicked);
@@ -134,7 +134,7 @@ And when I wanted to build the output variable that was my first div in my html,
 var outputElt = document.querySelector('.output');
 ...
 }
-Thus, we can use the length property of the NodeList object to determine the number of child nodes that matches the specified selector, then we can loop through all nodes.
+    Thus, we can use the length property of the NodeList object to determine the number of child nodes that matches the specified selector, then we can loop through all nodes.
 https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll
 Document.querySelectorAll()
 Returns a list of the elements within the document (using depth-first pre-order traversal of the document's nodes) that match the specified group of selectors. The object returned is a NodeList.
