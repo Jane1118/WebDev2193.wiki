@@ -91,7 +91,7 @@ onclick="document.getElementById('question').innerHTML = ''Of course!!">
 Click Me!</button>
 </body>
 Also, it can be applied to the change of font or style instead of CSS hover, active, because JavaScript functions as changing CSS, the html style. For instance, 
-<body>
+
 <h1>Are Jane a genius?</h1>
 <p id="strong">Of course!!</p>
 <button type="button" onclick="myFunction()">Click Me!</button>
@@ -103,7 +103,7 @@ x.style.fontFamily = "Herculanum"
 x.style.color = "#f2a4a";
 }
 </script>
-</body>
+
 Notice, you need to assign a variable x to put instructions on it.  And differing from CSS coding by font-family, we use fontFamily, capitalise the first letter of the second word instead of using dash.
 
 Another interesting but easy thing to do with JavaScript is to use a box window to display something. For instance, 
