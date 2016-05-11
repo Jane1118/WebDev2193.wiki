@@ -182,5 +182,29 @@ multiscroll plugin by Alvaro Trigo. Create divided multi-scrolling pages with tw
 Lighter slideshow: http://austenpayan.github.io/skippr/
 Typeahead: http://twitter.github.io/typeahead.js/
 jQuery: http://plugins.jquery.com/tag/animation/page/3/
-animation | jQuery Plugin Registry
+
+
+##LL 10: Use Array filter() Method to help search
+Syntax
+array.filter(function(currentValue,index,arr), thisValue)
+Inside, function(currentValue, index,arr) refers to requiring a function to be run for each element in the array. The index and arr are optional arguement, referring the array index and array object, respectively.
+For example,
+var ages = [32, 33, 16, 40];
+function checkAdult(age) {
+return age >= 18;
+}
+function myFunction() {
+document.getElementById("demo").innerHTML = ages.filter(checkAdult);
+}
+The result will be numbers that are larger than 18, that is, 32, 33, 40.
+We can use jQuery with filter,hidden to help us realize searching and filtering.
+Syntax
+$(selector).filter(criteria,function(index))
+http://api.jquery.com/filter/
+.filter() | jQuery API Documentation
 jQuery: The Write Less, Do More, JavaScript Library
+For example to filter color:
+$('div').filter('.'+color).slideDown();
+$('div').filter(':not(.'+color+')').slideUp();
+http://codepen.io/mburnette/pen/asgmt
+
