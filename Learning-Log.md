@@ -39,7 +39,7 @@ So, another popular way is to use  <div> element,  a block level element used fo
 
 
 
-##LL4 connection with HTML and CSS
+##LL3 connection with HTML and CSS
  I can use style function to define the position, color, size, font,etc of the text and image. 
 What I used in my HW1
  (h1 style="font-family:Chalkduster;color:white;text-align:center;font-size:60px;"	
@@ -89,6 +89,8 @@ skew(x-angle,y-angle)	Defines a 2D skew transformation along the X- and the Y-ax
 skewX(angle)	Defines a 2D skew transformation along the X-axis	
 skewY(angle)	Defines a 2D skew transformation along the Y-axis	
 http://codepen.io/jcoulterdesign/pen/xVJWvz
+These transition properties allow elements to change values over a specified duration, animating the property changes, rather than having them occur immediately.
+https://css-tricks.com/almanac/properties/t/transition/
 
 
 ##LL5 How to use @media 
