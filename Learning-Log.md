@@ -141,3 +141,20 @@ Returns a list of the elements within the document (using depth-first pre-order 
 https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector
 Document.querySelector()
 Returns the first element within the document (using depth-first pre-order traversal of the document's nodes|by first element in document markup and iterating through sequential nodes by order of amount of child nodes) that matches the specified group of selectors.
+
+
+##LL10: Install a jQuery plugin
+http://www.tutorialspoint.com/jquery/jquery-plugins.html
+
+Using jQuery plugin is a good way of learning a magic of JavaScript for beginners and relatively easy to learn. In addition to download the plugin and understand README, the first step is to load jQuery Library with geogle server and put it in <header> as we learned in class. And then, put the download files into corresponding folders, that is, put .js to js folders and .css to CSS folders. Also, just like linking to the regular .css stylesheet or javaScript, link to these files in <header> with your own .css file first in line to override parts of the pre-set from the plugin. Next, write according HTML and js based on the jQuery plugin documentation instructions to initialize the plugin. For example, Magnific Popup, a responsive lightbox & dialog script with focus on performanc with any device. http://dimsemenov.com/plugins/magnific-popup/documentation.html
+It instrcuts you from getting the files from Github repo to initializing popup by three ways: build an HTML element, build a group of childerns of one parent, build the "item" option whose value can be a single object or an array of objetcs. In general, it basically has two parts: the $(window).load and $(document).ready, and then the call to activate the plugin. In addition, users can make changes to default setting to the configurable JS options,make changes. For instance, https://www.woothemes.com/flexslider/
+Once the plugin is up and works, we can make some stylistic changes by writing CSS. Instead of revising the original one, overwriting the changes by writing you own classes in your .css file is better.
+Grid Plugin: http://gridster.net/#demos
+Scroll: http://alvarotrigo.com/multiScroll/#first
+multiscroll.js - split multi-scrolling pages plugin
+multiscroll plugin by Alvaro Trigo. Create divided multi-scrolling pages with two splited vertical layouts or panels.
+Lighter slideshow: http://austenpayan.github.io/skippr/
+Typeahead: http://twitter.github.io/typeahead.js/
+jQuery: http://plugins.jquery.com/tag/animation/page/3/
+animation | jQuery Plugin Registry
+jQuery: The Write Less, Do More, JavaScript Library
