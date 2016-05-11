@@ -41,7 +41,7 @@ Besides using the color names, RGB color values can be specified using this form
  use the (video) element, src:source from, type
 
 
-#homework2 CSS
+##LL5
 **Specify:**
 When the code declares after another, the later one will overrule the former.
 So use id="A" in html5, #A{} in CSS(id sector).  The higher the specificity weight of a selector, the more superiority the selector is given when a styling conflict occurs.
@@ -66,3 +66,10 @@ border-style
 border-color
 border-bottom/left/right/top
 border-image
+
+##LL5
+http://css3.bradshawenterprises.com/cfimg/
+
+Instead of Javascript to toggel class with a delay, I realized the effect of cross fading multiple images in my home page by easy CSS @keyframes Rule.  First, insert images abosolutely positioned on top of each other and define them by id. Secondly, use CSS keyframes to define them with different states, one with top image transparent, one with bottom imageopaque.The @keyframes Rule specifies the animation that  is created by gradually changing from one set of CSS styles to another. When the style change will happen can be specified  in percent, or with the keywords "from" and "to", which is the same as 0% (from, start) and 100% (to, end).  
+So, based on the number of images, the presenationa time and the duration for cross fading, I calculated the keyframes betweem 0% and 100%. The opacity for 0%, 100% and the first keyframe after 0 should be 1, which accounts for the transition time. And the opacity for the rest keyframes should be 0, which  accounts for the persentation time.  Due to many images locates in the same positon and uses the same rule, setting different time for delay can realize the effect by using animation-delay. And for many images, using nth-of-type (n) to define them is much easier than naming them with different classes.  But, there exits a problem that will not occur by using Javascript: it is not seamless. Due to there is no image after the last one, the next round will transform from blank (opacity:1) to the image. @-webkit-keyframes is used for Chrome, Safari, Opera and @keyframes is for  Standard syntax.
+  In addition, @keyframes Rule can realize the movement or other charater changing, such as color changing  of objects.
